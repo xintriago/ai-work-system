@@ -1,0 +1,29 @@
+# Secretos y credenciales — nunca versionar (estándar Fase A, 18 dic 2026)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+*.p8
+*.pfx
+id_rsa*
+secrets/
+
+# Cloudflare / despliegue
+.wrangler/
+
+# Dependencias y build
+node_modules/
+dist/
+
+# Datos locales
+*.db
+*.sqlite
+
+# Sistema y logs
+.DS_Store
+*.log
